@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Studio — Diseño & Estrategia Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <!-- Logo -->
+      <a href="#inicio" class="navbar__logo">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">NEXUS</span>
+      </a>
+
+      <!-- Nav links (desktop) -->
+      <nav class="navbar__links" id="navLinks">
+        <a href="#inicio"    class="nav-link">Inicio</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#nosotros"  class="nav-link">Nosotros</a>
+        <a href="#contacto"  class="nav-link">Contacto</a>
+        <!-- Dark mode toggle (inside mobile menu too) -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="toggle-icon">☀</span>
+        </button>
+      </nav>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════ -->
+    <section class="hero" id="inicio">
+      <!-- Background noise texture -->
+      <div class="hero__noise"></div>
+
+      <div class="hero__content">
+        <div class="hero__text">
+          <p class="hero__eyebrow reveal">Agencia Digital · Est. 2019</p>
+          <h1 class="hero__title reveal">
+            Diseñamos<br />
+            <em>experiencias</em><br />
+            que convierten
+          </h1>
+          <p class="hero__sub reveal">
+            Estrategia, diseño y tecnología fusionados en soluciones digitales que dejan huella. Llevamos marcas ambiciosas al siguiente nivel.
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#servicios" class="btn btn--primary">Explorar servicios</a>
+            <a href="#nosotros"  class="btn btn--ghost">Conoce el equipo →</a>
+          </div>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="hero__visual reveal">
+          <div class="hero__card-stack">
+            <div class="hcard hcard--back">
+              <span class="hcard__label">UI/UX</span>
+              <div class="hcard__bar" style="--w:75%"></div>
+              <div class="hcard__bar" style="--w:55%"></div>
+              <div class="hcard__bar" style="--w:85%"></div>
+            </div>
+            <div class="hcard hcard--mid">
+              <span class="hcard__metric">+340%</span>
+              <span class="hcard__metricLabel">ROI promedio</span>
+              <svg viewBox="0 0 80 40" class="hcard__sparkline">
+                <polyline points="0,35 15,25 30,30 45,10 60,15 80,5" fill="none" stroke="var(--accent)" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="hcard hcard--front">
+              <div class="hcard__avatar-row">
+                <div class="hcard__avatar">A</div>
+                <div class="hcard__avatar">M</div>
+                <div class="hcard__avatar">K</div>
+              </div>
+              <p class="hcard__copy">"El mejor equipo con el que hemos trabajado."</p>
+              <div class="hcard__stars">★★★★★</div>
+            </div>
+          </div>
+          <!-- Floating badge -->
+          <div class="hero__badge">
+            <span class="badge__num">98</span>
+            <span class="badge__txt">Proyectos<br/>entregados</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="hero__scroll">
+        <div class="scroll-line"></div>
+        <span>scroll</span>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         SERVICIOS
+    ═══════════════════════════════════════ -->
+    <section class="services" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">— Lo que hacemos</span>
+          <h2 class="section-title">Servicios<br /><em>especializados</em></h2>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="4" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2"/>
+                <rect x="26" y="4" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2"/>
+                <rect x="4" y="26" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2"/>
+                <rect x="26" y="26" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="service-card__num">01</div>
+            <h3 class="service-card__title">Diseño UI/UX</h3>
+            <p class="service-card__desc">Interfaces intuitivas y visualmente impactantes que guían al usuario hacia la conversión. Investigación, wireframes y prototipado de alta fidelidad.</p>
+            <a href="#contacto" class="service-card__link">Ver casos →</a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="6,34 16,20 26,28 38,10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="38" cy="10" r="3" fill="currentColor"/>
+                <line x1="6" y1="42" x2="42" y2="42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="service-card__num">02</div>
+            <h3 class="service-card__title">Estrategia Digital</h3>
+            <p class="service-card__desc">Análisis de mercado, definición de KPIs y hoja de ruta digital adaptada a tus objetivos. Crecimiento medible y sostenible.</p>
+            <a href="#contacto" class="service-card__link">Ver casos →</a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="8" width="36" height="26" rx="3" stroke="currentColor" stroke-width="2"/>
+                <line x1="16" y1="40" x2="32" y2="40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="24" y1="34" x2="24" y2="40" stroke="currentColor" stroke-width="2"/>
+                <polyline points="14,22 20,16 26,22 34,14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="service-card__num">03</div>
+            <h3 class="service-card__title">Desarrollo Web</h3>
+            <p class="service-card__desc">Sitios y aplicaciones web rápidas, accesibles y escalables. Stack moderno, código limpio y rendimiento optimizado desde el primer día.</p>
+            <a href="#contacto" class="service-card__link">Ver casos →</a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/>
+                <path d="M24 6 C14 14 14 34 24 42 C34 34 34 14 24 6" stroke="currentColor" stroke-width="2"/>
+                <line x1="6" y1="24" x2="42" y2="24" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="service-card__num">04</div>
+            <h3 class="service-card__title">Branding & Marca</h3>
+            <p class="service-card__desc">Identidad visual coherente que comunica tu esencia y diferencia a tu marca en un mercado saturado. Logos, paleta, tipografía y guía de uso.</p>
+            <a href="#contacto" class="service-card__link">Ver casos →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         SOBRE NOSOTROS
+    ═══════════════════════════════════════ -->
+    <section class="about" id="nosotros">
+      <div class="container">
+        <div class="about__grid">
+
+          <!-- Visual -->
+          <div class="about__visual reveal">
+            <div class="about__img-frame">
+              <!-- Abstract geometric illustration -->
+              <svg class="about__illustration" viewBox="0 0 400 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0" y="0" width="400" height="460" fill="var(--surface-2)" rx="16"/>
+                <!-- Big circle -->
+                <circle cx="200" cy="200" r="140" stroke="var(--accent)" stroke-width="1" stroke-dasharray="6 4" opacity="0.4"/>
+                <!-- Solid inner circle -->
+                <circle cx="200" cy="200" r="90" fill="var(--accent)" opacity="0.08"/>
+                <!-- Cross lines -->
+                <line x1="60" y1="200" x2="340" y2="200" stroke="var(--border)" stroke-width="1"/>
+                <line x1="200" y1="60" x2="200" y2="340" stroke="var(--border)" stroke-width="1"/>
+                <!-- Accent dot -->
+                <circle cx="200" cy="200" r="10" fill="var(--accent)"/>
+                <!-- Small satellites -->
+                <circle cx="310" cy="130" r="20" fill="var(--accent)" opacity="0.15"/>
+                <circle cx="90" cy="270" r="14" fill="var(--accent)" opacity="0.2"/>
+                <!-- Stats bar -->
+                <rect x="40" y="380" width="320" height="1" fill="var(--border)"/>
+                <rect x="40" y="392" width="200" height="8" rx="4" fill="var(--accent)" opacity="0.3"/>
+                <rect x="40" y="408" width="260" height="8" rx="4" fill="var(--accent)" opacity="0.2"/>
+                <rect x="40" y="424" width="140" height="8" rx="4" fill="var(--accent)" opacity="0.15"/>
+                <!-- Year badge -->
+                <rect x="280" y="370" width="80" height="70" rx="8" fill="var(--accent)" opacity="0.12"/>
+                <text x="320" y="400" text-anchor="middle" font-family="Bebas Neue" font-size="28" fill="var(--accent)" opacity="0.9">5+</text>
+                <text x="320" y="418" text-anchor="middle" font-family="DM Sans" font-size="9" fill="var(--text-2)" letter-spacing="1">AÑOS</text>
+              </svg>
+            </div>
+            <!-- Floating stat chips -->
+            <div class="about__chip about__chip--1 reveal">
+              <strong>48</strong> Clientes activos
+            </div>
+            <div class="about__chip about__chip--2 reveal">
+              <strong>12</strong> Países
+            </div>
+          </div>
+
+          <!-- Text -->
+          <div class="about__text">
+            <span class="section-tag reveal">— Sobre nosotros</span>
+            <h2 class="section-title reveal">Somos un equipo<br /><em>obsesionado</em><br />con los detalles</h2>
+            <p class="about__body reveal">
+              Fundado en 2019, Nexus Studio nació con una convicción clara: el diseño estratégico puede transformar negocios. Combinamos estética y lógica para crear productos digitales que generan resultados reales.
+            </p>
+            <p class="about__body reveal">
+              Nuestro equipo multidisciplinar de diseñadores, desarrolladores y estrategas trabaja de forma colaborativa, integrando cada decisión con tu visión de negocio.
+            </p>
+            <div class="about__metrics reveal">
+              <div class="metric">
+                <span class="metric__val">98%</span>
+                <span class="metric__lbl">Satisfacción<br/>del cliente</span>
+              </div>
+              <div class="metric">
+                <span class="metric__val">340%</span>
+                <span class="metric__lbl">ROI<br/>promedio</span>
+              </div>
+              <div class="metric">
+                <span class="metric__val">72h</span>
+                <span class="metric__lbl">Tiempo<br/>de respuesta</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         TESTIMONIOS
+    ═══════════════════════════════════════ -->
+    <section class="testimonials" id="testimonios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">— Lo que dicen</span>
+          <h2 class="section-title">Clientes que<br /><em>confían</em> en nosotros</h2>
+        </div>
+
+        <div class="testimonials__grid">
+
+          <div class="tcard reveal">
+            <div class="tcard__quote">"</div>
+            <p class="tcard__text">Nexus transformó por completo nuestra presencia digital. En 3 meses multiplicamos el tráfico orgánico y nuestras conversiones subieron un 280%. El equipo es excepcional.</p>
+            <div class="tcard__author">
+              <div class="tcard__avatar">LR</div>
+              <div>
+                <strong>Laura Reyes</strong>
+                <span>CEO, Bloom Commerce</span>
+              </div>
+            </div>
+            <div class="tcard__stars">★★★★★</div>
+          </div>
+
+          <div class="tcard tcard--featured reveal">
+            <div class="tcard__quote">"</div>
+            <p class="tcard__text">La nueva identidad de marca superó todas nuestras expectativas. El proceso fue impecable: escucharon, entendieron y entregaron algo que nunca habríamos imaginado solos.</p>
+            <div class="tcard__author">
+              <div class="tcard__avatar">MC</div>
+              <div>
+                <strong>Marcos Castillo</strong>
+                <span>Fundador, Kasai Foods</span>
+              </div>
+            </div>
+            <div class="tcard__stars">★★★★★</div>
+          </div>
+
+          <div class="tcard reveal">
+            <div class="tcard__quote">"</div>
+            <p class="tcard__text">Profesionalismo, creatividad y resultados medibles. Nuestra aplicación pasó de ser un MVP rudo a un producto que nuestros usuarios realmente aman.</p>
+            <div class="tcard__author">
+              <div class="tcard__avatar">SP</div>
+              <div>
+                <strong>Sofía Paredes</strong>
+                <span>Product Manager, FinTrack</span>
+              </div>
+            </div>
+            <div class="tcard__stars">★★★★★</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+         CTA
+    ═══════════════════════════════════════ -->
+    <section class="cta" id="contacto">
+      <div class="cta__noise"></div>
+      <div class="container">
+        <div class="cta__inner reveal">
+          <span class="section-tag">— Hablemos</span>
+          <h2 class="cta__title">¿Listo para llevar<br />tu marca <em>más lejos</em>?</h2>
+          <p class="cta__sub">Cada gran proyecto empieza con una conversación. Cuéntanos tu visión y construiremos algo extraordinario juntos.</p>
+          <div class="cta__actions">
+            <a href="mailto:hola@nexus.studio" class="btn btn--primary btn--large">Iniciar proyecto</a>
+            <a href="tel:+1234567890" class="btn btn--outline btn--large">+1 (234) 567-890</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#inicio" class="navbar__logo">
+            <span class="logo-mark">N</span>
+            <span class="logo-text">NEXUS</span>
+          </a>
+          <p>Diseño, estrategia y tecnología para marcas que quieren destacar.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Twitter" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Nav links -->
+        <div class="footer__col">
+          <h4>Navegación</h4>
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+
+        <!-- Services -->
+        <div class="footer__col">
+          <h4>Servicios</h4>
+          <a href="#">Diseño UI/UX</a>
+          <a href="#">Estrategia Digital</a>
+          <a href="#">Desarrollo Web</a>
+          <a href="#">Branding</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer__col">
+          <h4>Contacto</h4>
+          <a href="mailto:hola@nexus.studio">hola@nexus.studio</a>
+          <a href="tel:+1234567890">+1 (234) 567-890</a>
+          <span>Madrid, España</span>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2025 Nexus Studio. Todos los derechos reservados.</span>
+        <div class="footer__legal">
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
