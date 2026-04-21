@@ -11,30 +11,26 @@
 </head>
 <body>
 
-  <!-- ═══════════════════════════════════════
-       NAVBAR
-  ═══════════════════════════════════════ -->
+
   <header class="navbar" id="navbar">
     <div class="navbar__inner">
-      <!-- Logo -->
+     
       <a href="#inicio" class="navbar__logo">
         <span class="logo-mark">N</span>
         <span class="logo-text">NEXUS</span>
       </a>
 
-      <!-- Nav links (desktop) -->
       <nav class="navbar__links" id="navLinks">
         <a href="#inicio"    class="nav-link">Inicio</a>
         <a href="#servicios" class="nav-link">Servicios</a>
         <a href="#nosotros"  class="nav-link">Nosotros</a>
         <a href="#contacto"  class="nav-link">Contacto</a>
-        <!-- Dark mode toggle (inside mobile menu too) -->
+      
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
           <span class="toggle-icon">☀</span>
         </button>
       </nav>
 
-      <!-- Hamburger -->
       <button class="hamburger" id="hamburger" aria-label="Abrir menú">
         <span></span><span></span><span></span>
       </button>
@@ -43,11 +39,8 @@
 
   <main>
 
-    <!-- ═══════════════════════════════════════
-         HERO
-    ═══════════════════════════════════════ -->
     <section class="hero" id="inicio">
-      <!-- Background noise texture -->
+     
       <div class="hero__noise"></div>
 
       <div class="hero__content">
@@ -67,7 +60,7 @@
           </div>
         </div>
 
-        <!-- Hero visual -->
+       
         <div class="hero__visual reveal">
           <div class="hero__card-stack">
             <div class="hcard hcard--back">
@@ -93,7 +86,7 @@
               <div class="hcard__stars">★★★★★</div>
             </div>
           </div>
-          <!-- Floating badge -->
+       
           <div class="hero__badge">
             <span class="badge__num">98</span>
             <span class="badge__txt">Proyectos<br/>entregados</span>
@@ -101,7 +94,6 @@
         </div>
       </div>
 
-      <!-- Scroll hint -->
       <div class="hero__scroll">
         <div class="scroll-line"></div>
         <span>scroll</span>
@@ -109,9 +101,6 @@
     </section>
 
 
-    <!-- ═══════════════════════════════════════
-         SERVICIOS
-    ═══════════════════════════════════════ -->
     <section class="services" id="servicios">
       <div class="container">
         <div class="section-header reveal">
@@ -184,43 +173,39 @@
     </section>
 
 
-    <!-- ═══════════════════════════════════════
-         SOBRE NOSOTROS
-    ═══════════════════════════════════════ -->
     <section class="about" id="nosotros">
       <div class="container">
         <div class="about__grid">
 
-          <!-- Visual -->
           <div class="about__visual reveal">
             <div class="about__img-frame">
-              <!-- Abstract geometric illustration -->
+             
               <svg class="about__illustration" viewBox="0 0 400 460" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="0" y="0" width="400" height="460" fill="var(--surface-2)" rx="16"/>
-                <!-- Big circle -->
+          
                 <circle cx="200" cy="200" r="140" stroke="var(--accent)" stroke-width="1" stroke-dasharray="6 4" opacity="0.4"/>
-                <!-- Solid inner circle -->
+            
                 <circle cx="200" cy="200" r="90" fill="var(--accent)" opacity="0.08"/>
-                <!-- Cross lines -->
+          
                 <line x1="60" y1="200" x2="340" y2="200" stroke="var(--border)" stroke-width="1"/>
                 <line x1="200" y1="60" x2="200" y2="340" stroke="var(--border)" stroke-width="1"/>
-                <!-- Accent dot -->
+           
                 <circle cx="200" cy="200" r="10" fill="var(--accent)"/>
-                <!-- Small satellites -->
+               
                 <circle cx="310" cy="130" r="20" fill="var(--accent)" opacity="0.15"/>
                 <circle cx="90" cy="270" r="14" fill="var(--accent)" opacity="0.2"/>
-                <!-- Stats bar -->
+           
                 <rect x="40" y="380" width="320" height="1" fill="var(--border)"/>
                 <rect x="40" y="392" width="200" height="8" rx="4" fill="var(--accent)" opacity="0.3"/>
                 <rect x="40" y="408" width="260" height="8" rx="4" fill="var(--accent)" opacity="0.2"/>
                 <rect x="40" y="424" width="140" height="8" rx="4" fill="var(--accent)" opacity="0.15"/>
-                <!-- Year badge -->
+              
                 <rect x="280" y="370" width="80" height="70" rx="8" fill="var(--accent)" opacity="0.12"/>
                 <text x="320" y="400" text-anchor="middle" font-family="Bebas Neue" font-size="28" fill="var(--accent)" opacity="0.9">5+</text>
                 <text x="320" y="418" text-anchor="middle" font-family="DM Sans" font-size="9" fill="var(--text-2)" letter-spacing="1">AÑOS</text>
               </svg>
             </div>
-            <!-- Floating stat chips -->
+
             <div class="about__chip about__chip--1 reveal">
               <strong>48</strong> Clientes activos
             </div>
@@ -229,7 +214,7 @@
             </div>
           </div>
 
-          <!-- Text -->
+     
           <div class="about__text">
             <span class="section-tag reveal">— Sobre nosotros</span>
             <h2 class="section-title reveal">Somos un equipo<br /><em>obsesionado</em><br />con los detalles</h2>
@@ -260,9 +245,6 @@
     </section>
 
 
-    <!-- ═══════════════════════════════════════
-         TESTIMONIOS
-    ═══════════════════════════════════════ -->
     <section class="testimonials" id="testimonios">
       <div class="container">
         <div class="section-header reveal">
@@ -316,9 +298,6 @@
     </section>
 
 
-    <!-- ═══════════════════════════════════════
-         CTA
-    ═══════════════════════════════════════ -->
     <section class="cta" id="contacto">
       <div class="cta__noise"></div>
       <div class="container">
@@ -337,14 +316,10 @@
   </main>
 
 
-  <!-- ═══════════════════════════════════════
-       FOOTER
-  ═══════════════════════════════════════ -->
   <footer class="footer">
     <div class="container">
       <div class="footer__grid">
 
-        <!-- Brand -->
         <div class="footer__brand">
           <a href="#inicio" class="navbar__logo">
             <span class="logo-mark">N</span>
@@ -364,7 +339,7 @@
           </div>
         </div>
 
-        <!-- Nav links -->
+
         <div class="footer__col">
           <h4>Navegación</h4>
           <a href="#inicio">Inicio</a>
@@ -373,7 +348,7 @@
           <a href="#contacto">Contacto</a>
         </div>
 
-        <!-- Services -->
+        
         <div class="footer__col">
           <h4>Servicios</h4>
           <a href="#">Diseño UI/UX</a>
@@ -382,7 +357,6 @@
           <a href="#">Branding</a>
         </div>
 
-        <!-- Contact -->
         <div class="footer__col">
           <h4>Contacto</h4>
           <a href="mailto:hola@nexus.studio">hola@nexus.studio</a>
