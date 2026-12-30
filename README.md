@@ -1,6 +1,6 @@
-# Digital Agency Landing Page
+# Luciano Castellanos — Frontend Portfolio
 
-A responsive agency-style landing page created to practice visual design, responsive layouts, animations, and reusable frontend patterns with vanilla HTML, CSS, and JavaScript.
+A responsive personal portfolio created to present frontend projects, visual design, responsive layouts, animations, and reusable interface patterns with vanilla HTML, CSS, and JavaScript.
 
 ## Overview
 
